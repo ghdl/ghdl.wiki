@@ -30,7 +30,7 @@ There are several possible enhancements to the current implementation of the LLV
 
 Refs:
 - [FOSSI GSOC 2018 | GHDL: Improve LLVM backend](https://fossi-foundation.org/gsoc18-ideas.html#ghdl-improve-llvm-backend)
-- [#866](https://github.com/ghdl/ghdl/issues/866), [#744](https://github.com/ghdl/ghdl/issues/744), [#286](https://github.com/ghdl/ghdl/issues/286)
+- [#866](https://github.com/ghdl/ghdl/issues/866), [#667](https://github.com/ghdl/ghdl/issues/667), [#744](https://github.com/ghdl/ghdl/issues/744), [#286](https://github.com/ghdl/ghdl/issues/286)
 
 Support 64-bit with mcode on Windows
 ====================================

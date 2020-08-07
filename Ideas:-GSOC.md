@@ -23,7 +23,7 @@ Improve LLVM backend
 
 There are several possible enhancements to the current implementation of the LLVM backend.
 
-* Debugging is supported with LLVM 3.5 only, although up to version 10 is supported for simulation.
+* Debugging is supported with LLVM 3.5 or 6 only, although up to version 10 is supported for simulation.
 * The C++ API of LLVM should be used instead of the C API.
 * There was no real try to find the best order of optimization passes. This can significantly improve performance, since GHDL is currently single-threaded and CPU-bound.
 * Code coverage is not supported.

@@ -53,7 +53,7 @@ Multiple proofs of concept exist for co-execution of HDL simulators with other t
 Refs:
 - [FOSSI GSOC 2018 | Framework for Mixed-Language Simulation](https://fossi-foundation.org/gsoc18-ideas.html#framework-for-mixed-language-simulation)
 - [FOSSI GSOC 2017 | Open Source Mixed-Language HDL Simulation](https://fossi-foundation.org/gsoc17-ideas.html#open-source-mixed-language-hdl-simulation)
-- [#908](https://github.com/ghdl/ghdl/issues/908), [#800](https://github.com/ghdl/ghdl/issues/800)
+- [#908](https://github.com/ghdl/ghdl/issues/908), [#800](https://github.com/ghdl/ghdl/issues/800), [#1335](https://github.com/ghdl/ghdl/issues/1335)
 
 Mixed-signal (Digital-Analog)
 =============================

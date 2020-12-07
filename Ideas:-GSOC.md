@@ -94,7 +94,7 @@ Packaging for Windows and/or macOS
 
 GHDL can be installed with the most known package managers on GNU/Linux distributions (`apt`, `dnf`, `pacman`, etc.). However, this is not the case on Windows and/or macOS.
 
-On Windows, `PKGBUILD` files for MSYS2 are available, but not upstreamed. Nonetheless, it would be desirable to distribute an standalone package that does not depend on a ful MSYS2 installation (see [Building GHDL from Sources](https://ghdl.readthedocs.io/en/latest/getting/index.html)).
+On Windows, `PKGBUILD` files for MSYS2 are available and upstreamed. Nonetheless, it would be desirable to distribute an standalone package that does not depend on a full MSYS2 installation (see [Building GHDL from Sources](https://ghdl.readthedocs.io/en/latest/getting/index.html)).
 
 On macOS, a Homebrew formula might be written.
 

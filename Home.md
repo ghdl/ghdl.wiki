@@ -3,7 +3,7 @@ Welcome to the GHDL wiki!
 Although the core of GHDL is written in *Ada* (which isn't very popular), other languages are used in the project:
 - **C++** is used for interfacing with LLVM and GCC backends, and also for the Yosys plugin (see [ghdl-yosys-plugin](https://github.com/ghdl/ghdl-yosys-plugin)).
 - **C** is used for some low-level routines.
-- **Python** is used for some internal tools. There also a Python API that is used in the language server (see subdir [python](https://github.com/ghdl/ghdl/tree/master/python)).
+- **Python** is used for some internal tools. There also a Python API that is used in the language server (see subdir [pyGHDL](https://github.com/ghdl/ghdl/tree/master/pyGHDL)).
 - **TypeScript** is used in the VSCode extension of the language server (see [ghdl-language-server](https://github.com/ghdl/ghdl-language-server)).
 - **Shell** scripts are used to build vendor libraries, to build packages/artifacts, and for CI.
 - **reStructuredText**, **Markdown**, **HTML**/**CSS**/**JavaScript** and **LaTeX** are used for documentation.

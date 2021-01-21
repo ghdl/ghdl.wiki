@@ -19,7 +19,7 @@ See also [[Ideas: GSOC]] and [[Ideas: Documentation]].
 
 The manual contains a brief description of the [internals of GHDL](https://ghdl.readthedocs.io/en/latest/internals/Overview.html).
 
-Do not hesitate to ask questions either by creating an issue to by chatting on Gitter.
+Do not hesitate to ask questions either by creating an issue or in the chat (Gitter).
 
 Roadmap
 -------

@@ -3,7 +3,7 @@
   - Related Projects. Brief discussion about similarities/differences with other open source projects such as rust_hdl or pyVHDLParser.
 - Usage
   - Document `elab-order`: https://github.com/ghdl/ghdl/search?q=elab-order
-  - Rename `TOP_UNIT ARCH` to `PRIMARY_UNIT SECONDARY_UNIT`. The top unit might be either an entity or a configuration.
+  - Rename `PRIMARY_UNIT SECONDARY_UNIT` to `TOP_UNIT ARCH`. The top unit might be either an entity or a configuration.
   - Synthesis.
     - Clarify that we don't want to resolve the ambiguity between a unit name and a filename. ([September 27, 2020 5:38 PM](https://gitter.im/ghdl1/Lobby?at=5f70b1d8b39cb873c0884a95))
   - Docker.

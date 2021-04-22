@@ -2,7 +2,6 @@
   - libghdl. How to interact with GHDL through ``libghdl`` and/or ``libghdl-py``. ([#1437](https://github.com/ghdl/ghdl/issues/1437), [#1445](https://github.com/ghdl/ghdl/pull/1445), [#1449](https://github.com/ghdl/ghdl/pull/1449))
   - Related Projects. Brief discussion about similarities/differences with other open source projects such as rust_hdl or pyVHDLParser.
 - Usage
-  - Document `elab-order`: https://github.com/ghdl/ghdl/search?q=elab-order
   - Docker.
     - Probably copy/convert `README.md` and `USE_CASES.md` in ghdl/docker ([#166](https://github.com/ghdl/ghdl/issues/166)).
   - Language Server.
